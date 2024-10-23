@@ -12,6 +12,8 @@ from tqdm import trange, tqdm
 
 
 
+import utils.transport
+import utils.session
 # reference: https://github.com/gaopengcuhk/CLIP-Adapter/blob/main/clip_adapter.py#L55C1-L67C17
 class ClipAdapter(nn.Module):
     """
